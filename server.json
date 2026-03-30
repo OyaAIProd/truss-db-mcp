@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.claw-factory/truss-db-mcp",
-  "title": "TRUSS DB MCP \u2014 Database Query Server",
+  "title": "TRUSS DB MCP — Database Query Server",
   "description": "Database query MCP server with natural language SQL",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "truss-db-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "node",
       "transport": {
         "type": "stdio"
