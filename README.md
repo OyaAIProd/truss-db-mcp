@@ -1,5 +1,7 @@
 # truss-db-mcp
 
+[![SafeSkill 80/100](https://img.shields.io/badge/SafeSkill-80%2F100_Passes%20with%20Notes-yellow)](https://safeskill.dev/scan/claw-factory-truss-db-mcp)
+
 Database query MCP server for Claude Code. Connect to SQLite, PostgreSQL, or MySQL databases directly from your AI assistant.
 
 ## Quick Start
