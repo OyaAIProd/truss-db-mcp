@@ -1,7 +1,7 @@
 {
   "name": "truss-db-mcp",
-  "version": "1.0.0",
-  "description": "Database query MCP server for Claude Code \u2014 SQLite, PostgreSQL, and MySQL with AI-powered query tools",
+  "version": "1.0.1",
+  "description": "Database query MCP server for Claude Code — SQLite, PostgreSQL, and MySQL with AI-powered query tools",
   "type": "module",
   "bin": {
     "truss-db-mcp": "./dist/index.js"
@@ -14,6 +14,8 @@
   },
   "keywords": [
     "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "database",
     "sqlite",
     "postgresql",
@@ -22,7 +24,13 @@
     "query",
     "claude",
     "claude-code",
-    "ai"
+    "cursor",
+    "ai",
+    "ai-agent",
+    "agent",
+    "db",
+    "orm",
+    "tool"
   ],
   "author": "TRUSS",
   "license": "MIT",
