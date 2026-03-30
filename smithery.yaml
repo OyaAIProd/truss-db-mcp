@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      TRUSS_LICENSE_KEY:
+        type: string
+        description: "License key for Pro features (optional)"
+      DATABASE_URL:
+        type: string
+        description: "Database connection URL (postgres:// or mysql://)"
+      ANTHROPIC_API_KEY:
+        type: string
+        description: "API key for AI-powered query features (Pro tier)"
+      OPENAI_API_KEY:
+        type: string
+        description: "Alternative AI API key (Pro tier)"
+    required: []

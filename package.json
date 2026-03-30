@@ -1,0 +1,47 @@
+{
+  "name": "truss-db-mcp",
+  "version": "1.0.0",
+  "description": "Database query MCP server for Claude Code — SQLite, PostgreSQL, and MySQL with AI-powered query tools",
+  "type": "module",
+  "bin": {
+    "truss-db-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "eval": "tsx evals/run-evals.ts"
+  },
+  "keywords": [
+    "mcp",
+    "database",
+    "sqlite",
+    "postgresql",
+    "mysql",
+    "sql",
+    "query",
+    "claude",
+    "claude-code",
+    "ai"
+  ],
+  "author": "TRUSS",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "better-sqlite3": "^11.0.0"
+  },
+  "peerDependencies": {
+    "pg": "^8.12.0",
+    "mysql2": "^3.11.0"
+  },
+  "peerDependenciesMeta": {
+    "pg": { "optional": true },
+    "mysql2": { "optional": true }
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.19.0",
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
