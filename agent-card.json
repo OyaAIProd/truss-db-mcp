@@ -1,0 +1,80 @@
+{
+  "name": "TRUSS DB MCP — Natural Language Database Queries",
+  "description": "Database query MCP server for AI agents. Connect to SQLite, PostgreSQL, or MySQL databases and query them in natural language. Schema exploration, SQL generation, and query optimization — from your AI assistant.",
+  "version": "1.0.0",
+  "documentationUrl": "https://github.com/claw-factory/truss-db-mcp#readme",
+  "provider": {
+    "organization": "TRUSS / claw-factory",
+    "url": "https://claw-factory.github.io/truss-site"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "https://claw-factory.github.io/truss-site/a2a/v1",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "extendedAgentCard": false
+  },
+  "securitySchemes": {
+    "bearer": {
+      "type": "http",
+      "scheme": "bearer",
+      "description": "TRUSS license key — required for database connectivity"
+    }
+  },
+  "security": [{"bearer": []}],
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["application/json"],
+  "pricing": {
+    "free": false,
+    "paid": {
+      "amount": 25,
+      "currency": "USD",
+      "interval": "month",
+      "url": "https://claw-factory.github.io/truss-site"
+    }
+  },
+  "skills": [
+    {
+      "id": "db_natural_language_query",
+      "name": "Natural Language SQL",
+      "description": "Convert natural language questions into SQL queries and execute them against connected databases",
+      "tags": ["database", "sql", "natural-language", "nlp"],
+      "examples": ["Show me the top 10 customers by revenue this quarter", "How many users signed up last week?"],
+      "inputModes": ["text/plain"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "db_schema_exploration",
+      "name": "Schema Exploration",
+      "description": "Explore database schema, list tables, inspect column definitions, and understand relationships",
+      "tags": ["database", "schema", "exploration"],
+      "examples": ["Show me all tables and their relationships in this database"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "db_query_optimization",
+      "name": "Query Optimization",
+      "description": "Analyze slow queries, suggest indexes, and rewrite inefficient SQL for better performance",
+      "tags": ["database", "performance", "optimization", "sql"],
+      "examples": ["Optimize this slow PostgreSQL query that runs for 30 seconds"],
+      "inputModes": ["text/plain"],
+      "outputModes": ["text/plain", "application/json"]
+    },
+    {
+      "id": "db_execute_query",
+      "name": "Execute Query",
+      "description": "Execute a raw SQL query against SQLite, PostgreSQL, or MySQL and return structured results",
+      "tags": ["database", "sql", "execution"],
+      "examples": ["Run SELECT * FROM orders WHERE status = 'pending' LIMIT 100"],
+      "inputModes": ["text/plain"],
+      "outputModes": ["application/json"]
+    }
+  ]
+}
