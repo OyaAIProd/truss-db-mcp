@@ -1,7 +1,7 @@
 {
   "name": "truss-db-mcp",
   "version": "1.0.0",
-  "description": "Database query MCP server for Claude Code — SQLite, PostgreSQL, and MySQL with AI-powered query tools",
+  "description": "Database query MCP server for Claude Code \u2014 SQLite, PostgreSQL, and MySQL with AI-powered query tools",
   "type": "module",
   "bin": {
     "truss-db-mcp": "./dist/index.js"
@@ -35,13 +35,18 @@
     "mysql2": "^3.11.0"
   },
   "peerDependenciesMeta": {
-    "pg": { "optional": true },
-    "mysql2": { "optional": true }
+    "pg": {
+      "optional": true
+    },
+    "mysql2": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "typescript": "^5.5.0",
     "tsx": "^4.19.0",
     "@types/better-sqlite3": "^7.6.0",
     "@types/node": "^22.0.0"
-  }
+  },
+  "mcpName": "io.github.claw-factory/truss-db-mcp"
 }
